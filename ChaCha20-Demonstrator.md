@@ -6,7 +6,7 @@ This demo shows the creation of a C++ compiler with support for custom (RISCV) i
 2. Download the Virtual Machine Appliance (see below)
 3. Import the Appliance and Launch the Demo
     1. Open Virtual Box, import the appliance and start it
-    2. Login using username=demo and password=demo2025
+    2. Login using username=`demo` and password=`demo2025`
     3. Run the file "Seal ChaCha20 Demo" on the desktop
 4. Follow the instructions from the Jupyter Notebook that gets opened inside the browser
     - When first building the compiler, the browser might run out of memory and the Jupyter tab might crash. If that happens, just wait until the build completes and hit F5 in the browser tab to restore the Jupyter Notebook. You can then continue with the next steps. You can monitor the build progress even if the browser crashed by looking at the file "/home/demo/seal-demo/seal5-demo/.seal5/logs/seal5.log"
