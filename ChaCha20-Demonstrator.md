@@ -17,4 +17,4 @@ This demo shows the creation of a C++ compiler with support for custom (RISCV) i
 * RISC-V Summit 2025 Poster: https://riscv-europe.org/summit/2025/media/proceedings/2025-05-15-RISC-V-Summit-Europe-P3.1.04-SCHLAMELCHER-poster.pdf
 * RISC-V Summit 2025 Extended Abstract: https://riscv-europe.org/summit/2025/media/proceedings/2025-05-15-RISC-V-Summit-Europe-P3.1.04-SCHLAMELCHER-abstract.pdf
 * Virtual Machine (VM) Image: **We are currently looking for a place to upload the ~12 GiB virtual appliance, please check this page for updates (hopefully soon)**
-* Jupyter Notebook: **TDB**
+* Jupyter Notebook: [`chacha-demo.ipynb`](https://github.com/tum-ei-eda/seal5/blob/main/ipynb/chacha20_demo/chacha-demo.ipynb)
